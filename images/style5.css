@@ -1,0 +1,41 @@
+.tech-skills{
+    border-radius: 6px;
+    border: 7px solid whitesmoke;
+    padding: 0 auto;
+    margin: 110px;
+    box-shadow: 5px 0 25px black;
+
+} 
+.fk{
+    display: flex;
+    justify-content:space-between;
+    text-align: justify;
+    padding: 30px;
+     
+
+}
+.wk{
+    width: 100%;
+    height: 70px;
+    margin-top: -70px;
+    
+
+
+    
+}
+
+h1,p,h6{
+    text-align: center;
+}
+
+.fw{
+     font-size: 25px;
+    margin-top: -5px;
+    
+}
+p{
+    margin-top: -40px;
+}
+p{
+    color: gray;
+}

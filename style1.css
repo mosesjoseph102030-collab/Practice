@@ -1,0 +1,47 @@
+ body {
+            background-color: black;
+            color: whitesmoke;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        }
+
+         div {
+            display: inline-flex;
+            border-radius: 9px;
+            width: 650px;
+            height: 400px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            align-items: flex-end;
+            justify-content: center;
+            padding: 20px;
+            box-shadow: 0 0 10px white;
+            border: 2px groove cyan;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+    figcaption{
+        background-color: rgb(8, 44, 44);
+        color: whitesmoke;
+        border-radius: 8px;
+        padding: 15px;
+    }
+details summary{
+    cursor: pointer;
+    margin-top:0px;
+    color: cyan;
+}
+details p{
+    color: whitesmoke;
+}
+aside{
+    margin-top: 20px;
+    border-radius: 9px;
+    text-align: left;
+    width: 60%;
+    margin-right: auto;
+    margin-left: auto;
+    background-color:gray ;
+    padding: 20px;
+}
